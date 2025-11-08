@@ -1,0 +1,217 @@
+.add-album-container {
+  min-height: 100vh;
+  background-color: #f4e6c8;
+  display: flex;
+  flex-direction: column;
+}
+
+.add-album-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  background-color: #f4e6c8;
+}
+
+.back-button {
+  background: transparent;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #000;
+  padding: 8px;
+}
+
+.back-button:hover {
+  opacity: 0.7;
+}
+
+.page-title {
+  flex: 1;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  color: #000;
+  margin: 0;
+}
+
+.complete-button {
+  background: transparent;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  color: #000;
+  cursor: pointer;
+  padding: 8px 16px;
+}
+
+.complete-button:hover:not(:disabled) {
+  text-decoration: underline;
+}
+
+.complete-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.add-album-content {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+}
+
+.profile-section {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.profile-image-upload {
+  width: 120px;
+  height: 160px;
+  background-color: #fff;
+  border: 1px solid #000;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.profile-image-upload:hover {
+  background-color: #f5f5f5;
+}
+
+.profile-preview {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.upload-icon {
+  font-size: 40px;
+  color: #999;
+}
+
+.input-fields {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.input-group label {
+  font-size: 14px;
+  color: #000;
+  margin-bottom: 8px;
+}
+
+.input-group input,
+.input-group select {
+  padding: 8px 12px;
+  border: none;
+  border-bottom: 1px solid #000;
+  background: transparent;
+  font-size: 16px;
+  color: #000;
+  outline: none;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+  border-bottom: 2px solid #000;
+}
+
+.input-group input::placeholder {
+  color: #999;
+}
+
+.album-images-section {
+  background-color: #fff;
+  border: 1px solid #000;
+  border-radius: 8px;
+  padding: 16px;
+  min-height: 300px;
+}
+
+.images-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.image-item {
+  position: relative;
+  aspect-ratio: 1;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.album-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.remove-button {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.7);
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.remove-button:hover {
+  background-color: rgba(0, 0, 0, 0.9);
+}
+
+.add-image-button {
+  aspect-ratio: 1;
+  border: 1px solid #000;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  cursor: pointer;
+  background-color: #fff;
+  color: #000;
+  transition: background-color 0.2s;
+}
+
+.add-image-button:hover {
+  background-color: #f5f5f5;
+}
+
+/* 반응형 */
+@media (max-width: 768px) {
+  .profile-section {
+    flex-direction: column;
+  }
+
+  .profile-image-upload {
+    width: 100px;
+    height: 140px;
+    align-self: center;
+  }
+
+  .images-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

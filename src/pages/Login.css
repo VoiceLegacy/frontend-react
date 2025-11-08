@@ -1,0 +1,99 @@
+.login-container {
+  min-height: 100vh;
+  background-color: #f4e6c8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.login-content {
+  width: 100%;
+  max-width: 400px;
+}
+
+.app-title {
+  font-family: 'RobotoMono', monospace;
+  font-size: 30px;
+  letter-spacing: 4px;
+  font-weight: 600;
+  text-align: center;
+  margin: 0 0 8px 0;
+}
+
+.app-subtitle {
+  font-size: 14px;
+  color: black;
+  font-weight: 400;
+  text-align: center;
+  margin: 0 0 40px 0;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.input-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.input-label {
+  width: 40px;
+  font-size: 14px;
+  color: black;
+  font-weight: 500;
+}
+
+.input-field {
+  flex: 1;
+  background-color: white;
+  padding: 8px 10px;
+  border: 1px solid black;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.input-field:focus {
+  outline: none;
+  border-width: 1.2px;
+}
+
+.input-field:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.error-message {
+  color: #d32f2f;
+  font-size: 14px;
+  margin: 8px 0;
+  text-align: center;
+}
+
+.button-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 14px;
+}
+
+.text-button {
+  background: none;
+  border: none;
+  color: black;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 8px 16px;
+}
+
+.text-button:hover {
+  text-decoration: underline;
+}
+
+.text-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
